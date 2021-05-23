@@ -22,4 +22,4 @@ Table 1: Information Collected by various sources
 |3|Onion Corporation OLED expansion| |[OLD Expansion](https://docs.onion.io/omega2-docs/oled-expansion.html)
 |4|RGB diffused common cathod| |[RGB](https://randomnerdtutorials.com/electronics-basics-how-do-rgb-leds-work/)
 |5|JLCPCB customised PCB| |[PCB](https://www.printedcircuits.com/what-is-a-pcb/)
-
+ 
