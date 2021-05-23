@@ -1,4 +1,4 @@
-|Sl.no.|Studemt Name|Student USN|Github ID|
+|Sl.no.|Student Name|Student USN|Github ID|
 |------|------------|-----------|---------|
 |1|Chinmay Kotur|01FE20BEC048|Chinmay0O7|
 |2|Gururaj Hegade|01FE20BCS082|gururajhegade|
