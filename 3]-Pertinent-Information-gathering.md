@@ -22,4 +22,15 @@ Table 1: Information Collected by various sources
 |3|Onion Corporation OLED expansion| OLED display used to to display cozmo faces   |[OLD Expansion](https://docs.onion.io/omega2-docs/oled-expansion.html)
 |4|RGB diffused common cathode| |[RGB](https://randomnerdtutorials.com/electronics-basics-how-do-rgb-leds-work/)
 |5|JLCPCB customised PCB| printed circuit boards used to mechanically support and electrically connect electronic components using conductive pathways. |[PCB](https://www.printedcircuits.com/what-is-a-pcb/)
+
+
+## Sources:
+https://www.electronicshub.org/quadruped-robot-using-arduino/
+https://create.arduino.cc/projecthub/diyguyChris/arduino-spider-robot-quadruped-57b832
+Video link: https://www.youtube.com/watch?v=fvUhFBq7Z4g&t=8s
+
+
+
+
+
  
