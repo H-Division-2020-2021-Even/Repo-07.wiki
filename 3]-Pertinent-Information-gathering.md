@@ -17,9 +17,9 @@ Instructables user MusaW has recently released a detailed guide to create a four
 Table 1: Information Collected by various sources 
 |Sl.no.|Components or Parts used|Mechanism/working Principle Identified|Links|
 |------|------------------------|--------------------------------------|-----|
-|1|Arduino nano R3|micro controller based on a removable, dual inline package (DIP) AT mega 328 AVR microcontroller. | [Arduino Nano R3](https://create.arduino.cc/projecthub/products/arduino-nano-r3)|
-|2|Bluetooth Low Energy (BLE) Module (Generic)| | [BLE](https://www.oreilly.com/library/view/getting-started-with/9781491900550/ch01.html)
-|3|Onion Corporation OLED expansion| |[OLD Expansion](https://docs.onion.io/omega2-docs/oled-expansion.html)
-|4|RGB diffused common cathod| |[RGB](https://randomnerdtutorials.com/electronics-basics-how-do-rgb-leds-work/)
-|5|JLCPCB customised PCB| |[PCB](https://www.printedcircuits.com/what-is-a-pcb/)
+|1|Arduino nano R3|enables the operation of robot by android app. uploading set up code which allow to put each servo motor in right position. | [Arduino Nano R3](https://create.arduino.cc/projecthub/products/arduino-nano-r3)|
+|2|Bluetooth Low Energy (BLE) Module (Generic)|jji  | [BLE](https://www.oreilly.com/library/view/getting-started-with/9781491900550/ch01.html)
+|3|Onion Corporation OLED expansion| OLED display used to to display cozmo faces   |[OLD Expansion](https://docs.onion.io/omega2-docs/oled-expansion.html)
+|4|RGB diffused common cathode| |[RGB](https://randomnerdtutorials.com/electronics-basics-how-do-rgb-leds-work/)
+|5|JLCPCB customised PCB| printed circuit boards used to mechanically support and electrically connect electronic components using conductive pathways. |[PCB](https://www.printedcircuits.com/what-is-a-pcb/)
  
