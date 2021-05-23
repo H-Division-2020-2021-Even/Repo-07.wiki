@@ -26,7 +26,11 @@ Table 1: Information Collected by various sources
 
 ## Sources:
 https://www.electronicshub.org/quadruped-robot-using-arduino/
+
+
 https://create.arduino.cc/projecthub/diyguyChris/arduino-spider-robot-quadruped-57b832
+
+
 Video link: https://www.youtube.com/watch?v=fvUhFBq7Z4g&t=8s
 
 
