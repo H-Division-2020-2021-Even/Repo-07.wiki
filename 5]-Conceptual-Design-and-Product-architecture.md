@@ -1,10 +1,26 @@
+# 2.1 Establishing Functions
 ### Table 1 : List of  all identified functions
 |Sl.no.| Funtions|
 |------|---------|
-|1|
-|2|
-|3|
-|4|
-|5|
-|6|
-|7|
+|1|Controlling Bot|
+|2|Display alert light|
+|3|Casing|
+|4|Movement of legs|
+|5|Navigate through different terrains|
+|6|Mechanical support to legs|
+|7|Sensing obstacles|
+|8|Detection of free space|
+|9|Take action accordingly|
+|10|Movement of bot|
+
+# 2.2 Function Tree
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/ft.jpg?raw=true)
+
+# 2.3 Establishing means- Morphological Chart
+|Sl.no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|------|---------|------|------|------|------|
+|1|Movement of legs|Servo motor|DC motor|Stepper motor| |
+|2|Controlling bot|Remote control|Mobile app|Wired control| |
+|3|Object Detection|Ultra sonic sensor|IR sensor|LDR sensor|proximity sensor|
+|4|Display alert message|OLED display|LCD screen|LED bulbs| |
+|5|casing|Metallic|Plastic|Fibre|Foam|
