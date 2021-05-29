@@ -16,7 +16,11 @@
 # 2.2 Function Tree
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/ftt.jpg?raw=true)
 
-# 2.3 Establishing means- Morphological Chart
+# 2.3 List of identified Functions
+1. Obstacle detection.
+2. Movement of bot
+3. Casing unit 
+# 2.4 Establishing means- Morphological Chart
 |Sl.no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
 |1|Movement of legs|Servo motor|DC motor|Stepper motor|Toy servo motor |
