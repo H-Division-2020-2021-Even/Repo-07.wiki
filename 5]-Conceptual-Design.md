@@ -19,8 +19,8 @@
 # 2.3 Establishing means- Morphological Chart
 |Sl.no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
-|1|Movement of legs|Servo motor|DC motor|Stepper motor| |
-|2|Controlling bot|Remote control|Mobile app|Wired control| |
+|1|Movement of legs|Servo motor|DC motor|Stepper motor|Toy servo motor |
+|2|Controlling bot|Remote control|Mobile App|Joystick control| |
 |3|Object Detection|Ultra sonic sensor|IR sensor|LDR sensor|proximity sensor|
 |4|Display alert message|OLED display|LCD screen|LED bulbs| |
-|5|casing|Metallic|Plastic|Fibre|Foam|
+|5|Casing|Metallic|Plastic|Fibre|Foam|
