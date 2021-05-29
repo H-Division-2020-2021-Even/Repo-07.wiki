@@ -22,5 +22,5 @@
 |1|Movement of legs|Servo motor|DC motor|Stepper motor|Toy servo motor |
 |2|Controlling bot|Remote control|Mobile App|Joystick control|Voice controlling |
 |3|Object Detection|Ultra sonic sensor|IR sensor|LDR sensor|proximity sensor|
-|4|Display alert message|OLED display|LCD screen|LED bulbs| |
+|4|Display alert message|OLED display|LCD screen|LED bulbs|Mobile App Notification |
 |5|Casing|Metallic|Plastic|Fibre|Foam|
