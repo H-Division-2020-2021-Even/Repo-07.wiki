@@ -14,7 +14,7 @@
 |10|Movement of bot|
 
 # 2.2 Function Tree
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/ft.jpg?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/ftt.jpg?raw=true)
 
 # 2.3 Establishing means- Morphological Chart
 |Sl.no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
