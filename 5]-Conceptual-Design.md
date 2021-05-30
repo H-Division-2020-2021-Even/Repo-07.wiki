@@ -28,3 +28,7 @@
 |3|Object Detection|Ultra sonic sensor|IR sensor|LDR sensor|proximity sensor|
 |4|Display alert message|OLED display|LCD screen|LED bulbs|Mobile App Notification |
 |5|Casing|Metallic|Plastic|Fibre|Foam|
+
+#2.5 Concept Generation
+## 2.5.1 Comcept 1
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/SAVE_20210530_233041.jpg?raw=true)
