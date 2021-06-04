@@ -32,3 +32,6 @@
 #2.5 Concept Generation
 ## 2.5.1 Comcept 1
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/SAVE_20210530_233041.jpg?raw=true)
+
+## 2.5.2 Concept 2
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/jms6pg3v_l.jpg?raw=true)
