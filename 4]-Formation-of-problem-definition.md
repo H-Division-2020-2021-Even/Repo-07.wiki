@@ -6,7 +6,7 @@
 |3|What must be it's dimensions?|The robot must have dimension of 1ft X 1ft X 0.5ft|Constraint|
   |4 |What extra feature should be added to the robot?|The robot must be able to move like a spider and must be able to detect obstacles in its path and must take action accordingly |Function|
 |5|How do you wish the machine operating?|The robot must be controlled by a mobile app|Function|
-|6|What must be max weight of the machine?|The robot must cost less than 3kg|Constraint|
+|6|What must be max weight of the machine?|The robot must cost less than 1kg|Constraint|
 |7|How fast should the robot move?|The robot must move at a speed of 1km/hr|Constraint|
 |8|How many legs should the robot have?|The robot must be 4 legged|Constraint|
 
