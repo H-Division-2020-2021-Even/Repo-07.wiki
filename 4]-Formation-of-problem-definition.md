@@ -42,7 +42,7 @@ Design a robot which mimics spider and moves at speed of 1km/hr, weighing less t
 ### Problem definition version 1.3 : 
 Design a robot which must be able to move like a spider and must be able to detect obstacles in its path and must take action accordingly and must be controlled by mobile App.
 
-### FINAL PROBLEM DEFINITION
+ ## FINAL PROBLEM DEFINITION
 
 Design a robot which mimics spider which can be controlled by a mobile App. The robot must be operated by DC power supply  must be able to detect obstacles and take movement in the free available space and must be supported by four legs. The robot must cost less than 4k,  the dimensions must be 1ft X 1ft X 0.5ft, weighing less than 1kg, must be able to move at speed of 1km/hr.
 
