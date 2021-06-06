@@ -24,7 +24,7 @@
 |Sl.no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
 |1|Movement of legs|Servo motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Servo-Motor.jpg?raw=true)|DC motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/dc.jpg?raw=true)|Stepper motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/stepper-motor-500x500.jpg?raw=true)|Toy servo motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/toy%20servo.jpg?raw=true) |
-|2|Controlling bot|Remote control|Mobile App|Joystick control|Voice controlling |
+|2|Controlling bot|Remote control![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/remote.jpg?raw=true)|Mobile App![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/mobile.jpg?raw=true)|Joystick control![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/joystick.jpg?raw=true)|Voice controlling ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/voice.jpg?raw=true)|
 |3|Object Detection|Ultra sonic sensor|IR sensor|LDR sensor|proximity sensor|
 |4|Display alert message|OLED display|LCD screen|LED bulbs|Mobile App Notification |
 |5|Casing|Metallic|Plastic|Fibre|Foam|
