@@ -24,14 +24,14 @@ Design a robot which mimics spider that works on DC supply must be able to detec
 |Sl.no.|Constraints|
 |------|-----------|
 |1|The robot must cost less than Rs.4000|
-|2| The robot must have a dimensions of 1ft*1ft*0.5ft|
+|2| The robot must have a dimensions of 1ftx1ftx0.5ft|
 |3| The robot must weigh less than 1kg.|
 |4| The robot must move at a speed of 1km/hr.|
-|5| The robot must be four legged..|
+|5| The robot must be four legged.|
 
   
 ### Problem definition version 1.2 : 
-Design a robot which mimics spider and moves at speed of 1km/hr, weighing less than 1kg, must be four legged, having a dimensions of 1ft*1ft*0.5ft which must cost less than Rs.4000.
+Design a robot which mimics spider and moves at speed of 1km/hr, weighing less than 1kg, must be four legged, having a dimensions of 1ftx1ftx0.5ft which must cost less than Rs.4000.
 
 ## Establishing Functions
 |Sl.no.|Functions|
