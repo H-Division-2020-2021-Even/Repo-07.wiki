@@ -25,8 +25,8 @@
 |------|---------|------|------|------|------|
 |1|Movement of legs|Servo motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Servo-Motor.jpg?raw=true)|DC motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/dc.jpg?raw=true)|Stepper motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/stepper-motor-500x500.jpg?raw=true)|Toy servo motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/toy%20servo.jpg?raw=true) |
 |2|Controlling bot|Remote control![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/remote.jpg?raw=true)|Mobile App![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/mobile.jpg?raw=true)|Joystick control![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/joystick.jpg?raw=true)|Voice controlling ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/voice.jpg?raw=true)|
-|3|Object Detection|Ultra sonic sensor|IR sensor|LDR sensor|proximity sensor|
-|4|Display alert message|OLED display|LCD screen|LED bulbs|Mobile App Notification |
+|3|Object Detection|Ultra sonic sensor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/ultra%20sonic.jpg?raw=true)|IR sensor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/ir%20sensor.jpg?raw=true)|LDR sensor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/ldr.jpg?raw=true)|proximity sensor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/proximity.jpeg?raw=true)|
+|4|Display alert message|OLED display![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/oled.jpg?raw=true)|LCD screen![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/lcd.jpg?raw=true)|LED bulbs![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/led.jpg?raw=true)|Mobile App Notification ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/notification.jpg?raw=true)|
 |5|Casing|Metallic|Plastic|Fibre|Foam|
 
 # 2.5 Concept Generation
