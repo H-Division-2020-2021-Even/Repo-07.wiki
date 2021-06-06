@@ -10,9 +10,32 @@
 |7|How fast should the robot move?|The robot must move at a speed of 1km/hr|Constraint|
 |8|How many legs should the robot have?|The robot must be 4 legged|Constraint|
 
-### PROBLEM DEFINITION
+## 1.3 Identifying Client's Objectives
+1. The robot must work on DC supply.
+2. The robot must be able to Detect obstacle.
+3. Take movement in the free available space. 
 
-Design a robot which mimics spider which can be controlled by a mobile App. The robot must be operated by DC power supply and must be supported by four legs. The robot must cost less than 4k,  the dimensions must be 1ft X 1ft X 0.5ft, weighing less than 1kg, must be able to move at speed of 1km/hr.
+### Problem definition version 1.1 :
+Design a robot which mimics spider that works on DC supply must be able to detect obstacles and take movement accordingly.
+
+## Identifying Constraints
+1. The robot must cost less than Rs.4000
+2. The robot must have a dimensions of 1ft*1ft*0.5ft
+3. The robot must weigh less than 1kg.
+4. The robot must move at a speed of 1km/hr.
+5. The robot must be four 
+### Problem definition version 1.2 : 
+Design a robot which mimics spider and moves at speed of 1km/hr, weighing less than 1kg, must be four legged, having a dimensions of 1ft*1ft*0.5ft which must cost less than Rs.4000.
+
+## Establishing Functions
+1. The robot must be able to move like a spider and must be able to detect obstacles in its path and must take action accordingly.
+2. The robot must be controlled by mobile App.
+### Problem definition version 1.3 : 
+Design a robot which must be able to move like a spider and must be able to detect obstacles in its path and must take action accordingly and must be controlled by mobile App.
+
+### FINAL PROBLEM DEFINITION
+
+Design a robot which mimics spider which can be controlled by a mobile App. The robot must be operated by DC power supply  must be able to detect obstacles and take movement in the free available space and must be supported by four legs. The robot must cost less than 4k,  the dimensions must be 1ft X 1ft X 0.5ft, weighing less than 1kg, must be able to move at speed of 1km/hr.
 
 
 
