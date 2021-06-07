@@ -17,9 +17,9 @@
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/fft.jpg?raw=true)
 
 # 2.3 List of identified Functions
-1. Obstacle detection unit.
+1. Obstacle detection
 2. Movement of bot 
-3. Casing unit 
+3. Casing 
 # 2.4 Establishing means- Morphological Chart
 |Sl.no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
