@@ -5,9 +5,16 @@
 2. Obstacle detection. 
 3. Casing.
 
-#interaction between subsystems
+# 2.3interaction between subsystems
+ 
 |movement unit | with obstacle detection unit| with casing|
 |--------------|-----------------------------|------------|
 |data interaction|      no                   |  no        |
 |material interaction|  no                   |   yes      |
 |spatial interaction|    no                  |    yes     |  
+
+| obstacle detection unit| movement unit  | with casing|
+|------------------------|----------------|------------|
+|data interaction|  yes                   |no          |                
+|material interaction| no                 |no          |
+|spatial interaction| yes                 |yes         |
