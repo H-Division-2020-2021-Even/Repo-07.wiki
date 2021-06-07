@@ -7,4 +7,7 @@
 
 #interaction between subsystems
 |movement unit | with obstacle detection unit| with casing|
-|--------------|-----------------------------|-----------|
+|--------------|-----------------------------|------------|
+|data interaction|      no                   |  no        |
+|material interaction|  no                   |   yes      |
+|spatial interaction|    no                  |    yes     |  
