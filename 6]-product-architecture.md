@@ -4,3 +4,7 @@
 1. Movement of bot.
 2. Obstacle detection. 
 3. Casing.
+
+#interaction between subsystems
+|movement unit | with obstacle detection unit| with casing|
+|--------------|-----------------------------|-----------|
