@@ -7,14 +7,26 @@
 
 # 2.3interaction between subsystems
  
+ with movement unit
 |movement unit | with obstacle detection unit| with casing|
 |--------------|-----------------------------|------------|
 |data interaction|      no                   |  no        |
 |material interaction|  no                   |   yes      |
 |spatial interaction|    no                  |    yes     |  
 
+
+with obstacle detection unit 
+
 | obstacle detection unit| movement unit  | with casing|
 |------------------------|----------------|------------|
 |data interaction|  yes                   |no          |                
 |material interaction| no                 |no          |
 |spatial interaction| yes                 |yes         |
+
+
+with casing unit
+| casing unit          |movement unit      |obstacle detection unit |
+|----------------------|-------------------|------------------------|
+|data interaction      |  no               | no                     |
+|material interaction  |  yes              | yes                    |
+|spatial interaction   |  yes              |  yes                   |
