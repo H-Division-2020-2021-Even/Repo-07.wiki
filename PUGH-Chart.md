@@ -21,13 +21,13 @@
 ### PUGH CHART
 |Objectives|Design1|Design2|Design3|Design4|
 |---------|--------|-----|------|-----|
-|Movement| |Datum|
-|Control| |Datum|
-|Weight| |Datum|
-|Use of standard parts| |Datum|
-|Cost||Datum|
-|Alert message||Datum|
-|+ Score|
-|-Score|
-|Total|
+|Movement| +|Datum|+|+|
+|Control|+ |Datum|+|+|
+|Weight| +|Datum|+|-|
+|Use of standard parts|- |Datum|-|+|
+|Cost|-|Datum|-|-|
+|Alert message|++|Datum|--|+|
+|+ Score|40|-|24|32|
+|-Score|16|-|32|16|
+|Total|24|-|-8|16|
 
