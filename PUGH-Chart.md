@@ -1,6 +1,14 @@
 ## IDENTIFIED AND PRIORITISED OBJECTIVES
-1. Control
-2. Weight
-3. Use of Standard parts
-4. Cost
-5. Alert message
+1. Movement
+2. Control
+3. Weight
+4. Use of Standard parts
+5. Cost
+6. Alert message
+
+
+### Assign weightage for the stated objectives
+
+ |--------------|--------------|
+ |Objectives|Weightage|
+
