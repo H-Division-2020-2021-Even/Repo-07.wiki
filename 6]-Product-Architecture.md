@@ -10,23 +10,23 @@
 ### With Movement unit
 |movement unit | with obstacle detection unit| with casing|
 |--------------|-----------------------------|------------|
-|data interaction|      no                   |  no        |
-|material interaction|  no                   |   yes      |
-|spatial interaction|    no                  |    yes     |  
+|data interaction|      No                   |  No        |
+|material interaction|  No                   |   Yes      |
+|spatial interaction|    No                  |    Yes     |  
 
 
 ### With Obstacle detection unit 
 
 | obstacle detection unit| movement unit  | with casing|
 |------------------------|----------------|------------|
-|data interaction|  yes                   |no          |                
-|material interaction| no                 |no          |
-|spatial interaction| yes                 |yes         |
+|data interaction|  Yes                   |No          |                
+|material interaction| No                 |No          |
+|spatial interaction| Yes                 |Yes         |
 
 
 ### With casing unit
 | casing unit          |movement unit      |obstacle detection unit |
 |----------------------|-------------------|------------------------|
-|data interaction      |  no               | no                     |
-|material interaction  |  yes              | yes                    |
-|spatial interaction   |  yes              |  yes                   |
+|data interaction      |  No               | No                     |
+|material interaction  |  Yes              | Yes                    |
+|spatial interaction   |  Yes              |  Yes                   |
