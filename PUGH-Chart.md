@@ -18,3 +18,16 @@
 |cost|9|
 |Alert message|8|
 
+### PUGH CHART
+|Objectives|Design1|Design2|Design3|Design4|
+|---------|--------|-----|------|-----|
+|Movement| |Datum|
+|Control| |Datum|
+|Weight| |Datum|
+|Use of standard parts| |Datum|
+|Cost||Datum|
+|Alert message||Datum|
+|+ Score|
+|-Score|
+|Total|
+
