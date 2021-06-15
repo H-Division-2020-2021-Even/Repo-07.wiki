@@ -8,25 +8,25 @@
 # Interaction between subsystems
  
 ### With Movement unit
-|movement unit | with obstacle detection unit| with casing|
+|Movement unit | Obstacle detection unit| Casing|
 |--------------|-----------------------------|------------|
-|data interaction|      No                   |  No        |
-|material interaction|  No                   |   Yes      |
-|spatial interaction|    No                  |    Yes     |  
+|Data interaction|      No                   |  No        |
+|Material interaction|  No                   |   Yes      |
+|Spatial interaction|    No                  |    Yes     |  
 
 
 ### With Obstacle detection unit 
 
-| obstacle detection unit| movement unit  | with casing|
+| Obstacle detection unit| Movement unit  | Casing|
 |------------------------|----------------|------------|
-|data interaction|  Yes                   |No          |                
-|material interaction| No                 |No          |
-|spatial interaction| Yes                 |Yes         |
+|Datta interaction|  Yes                   |No          |                
+|Material interaction| No                 |No          |
+|Spatial interaction| Yes                 |Yes         |
 
 
 ### With casing unit
 | casing unit          |movement unit      |obstacle detection unit |
 |----------------------|-------------------|------------------------|
-|data interaction      |  No               | No                     |
-|material interaction  |  Yes              | Yes                    |
-|spatial interaction   |  Yes              |  Yes                   |
+|Data interaction      |  No               | No                     |
+|Material interaction  |  Yes              | Yes                    |
+|Spatial interaction   |  Yes              |  Yes                   |
