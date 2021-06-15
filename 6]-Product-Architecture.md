@@ -8,10 +8,10 @@
 # Interaction between subsystems
  
 ### With Movement unit
-|Movement unit | Obstacle detection unit| Casing|
-|--------------|-----------------------------|------------|
-|Data interaction|      No                   |  No        |
-|Material interaction|  No                   |   Yes      |
+|Movement unit | Obstacle detection unit| Casing| justification |
+|--------------|-----------------------------|------------|------|
+|Data interaction|      tes                   |  No        | there is some data transfer between obstacle detection unit and movement unit. but there is|  
+|Material interaction|  No                   |   Yes      |but there is no data transfer between movement and casing unit.|
 |Spatial interaction|    No                  |    Yes     |  
 
 
