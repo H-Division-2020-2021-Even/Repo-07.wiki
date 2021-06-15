@@ -25,7 +25,7 @@
 
 
 ### With casing unit
-| casing unit          |movement unit      |obstacle detection unit |
+| Casing unit          |Movement unit      |Obstacle detection unit |
 |----------------------|-------------------|------------------------|
 |Data interaction      |  No               | No                     |
 |Material interaction  |  Yes              | Yes                    |
