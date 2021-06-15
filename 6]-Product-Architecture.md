@@ -17,16 +17,16 @@
 
 ### With Obstacle detection unit 
 
-| Obstacle detection unit| Movement unit  | Casing|
-|------------------------|----------------|------------|
-|Datta interaction|  Yes                   |No          |                
-|Material interaction| No                 |No          |
-|Spatial interaction| Yes                 |Yes         |
+| Obstacle detection unit| Movement unit  | Casing| justification |
+|------------------------|----------------|------------|----------|
+|Data interaction|  Yes                  |No          |  there is some data transfer between obstacle detection unit and movement unit. but there is but there is no data transfer between obstacle detection and casing unit.|                 
+|Material interaction| No                 |no          | no material will be interacted with both movement and casing unit. |  
+|Spatial interaction| no                 |Yes         | there is material interaction between casing and obstacle detection unit since movement unit work according to the instructions of obstacle detection unit.|  
 
 
 ### With casing unit
-| Casing unit          |Movement unit      |Obstacle detection unit |
-|----------------------|-------------------|------------------------|
+| Casing unit          |Movement unit      |Obstacle detection unit | justification |
+|----------------------|-------------------|------------------------|---------------|
 |Data interaction      |  No               | No                     |
 |Material interaction  |  Yes              | Yes                    |
 |Spatial interaction   |  Yes              |  Yes                   |
