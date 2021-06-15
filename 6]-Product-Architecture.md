@@ -1,13 +1,13 @@
-# 2.2 Function Tree
+# Function Tree
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/fft.jpg?raw=true)
-# 2.3 subsystem list 
+# Subsystem list 
 1. Movement of bot.
 2. Obstacle detection. 
 3. Casing.
 
-# 2.4 interaction between subsystems
+# Interaction between subsystems
  
-  with movement unit
+### With Movement unit
 |movement unit | with obstacle detection unit| with casing|
 |--------------|-----------------------------|------------|
 |data interaction|      no                   |  no        |
@@ -15,7 +15,7 @@
 |spatial interaction|    no                  |    yes     |  
 
 
-  with obstacle detection unit 
+### With Obstacle detection unit 
 
 | obstacle detection unit| movement unit  | with casing|
 |------------------------|----------------|------------|
@@ -24,7 +24,7 @@
 |spatial interaction| yes                 |yes         |
 
 
-  with casing unit
+### With casing unit
 | casing unit          |movement unit      |obstacle detection unit |
 |----------------------|-------------------|------------------------|
 |data interaction      |  no               | no                     |
