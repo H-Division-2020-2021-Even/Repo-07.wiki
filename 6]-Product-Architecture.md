@@ -10,9 +10,9 @@
 ### With Movement unit
 |Movement unit | Obstacle detection unit| Casing| justification |
 |--------------|-----------------------------|------------|------|
-|Data interaction|      tes                   |  No        | there is some data transfer between obstacle detection unit and movement unit. but there is but there is no data transfer between movement and casing unit.|  
-|Material interaction|  No                   |   Yes      | 
-|Spatial interaction|    No                  |    Yes     |  
+|Data interaction|      yes                   |  No        | there is some data transfer between obstacle detection unit and movement unit. but there is but there is no data transfer between movement and casing unit.|  
+|Material interaction|  No                   |   Yes      | there is no material transfer between movement and obstacle detection unit. but there is some kind of material transfer between casing and movement unit. |
+|Spatial interaction|    No                  |    Yes     | movement unit includes some alignment with casing unit. but there is no spatial interaction between movement and casing unit. |
 
 
 ### With Obstacle detection unit 
