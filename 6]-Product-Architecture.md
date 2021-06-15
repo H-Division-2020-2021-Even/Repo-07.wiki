@@ -21,7 +21,7 @@
 |------------------------|----------------|------------|----------|
 |Data interaction|  Yes                  |No          |  there is some data transfer between obstacle detection unit and movement unit. but there is but there is no data transfer between obstacle detection and casing unit.|                 
 |Material interaction| No                 |no          | no material will be interacted with both movement and casing unit. |  
-|Spatial interaction| no                 |Yes         | there is material interaction between casing and obstacle detection unit since movement unit work according to the instructions of obstacle detection unit.|  
+|Spatial interaction| no                 |Yes         | there is material interaction between casing and obstacle detection unit since movement unit work according to the instructions of movement unit.|  
 
 
 ### With casing unit
