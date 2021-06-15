@@ -27,6 +27,6 @@
 ### With casing unit
 | Casing unit          |Movement unit      |Obstacle detection unit | justification |
 |----------------------|-------------------|------------------------|---------------|
-|Data interaction      |  No               | No                     |
-|Material interaction  |  Yes              | Yes                    |
-|Spatial interaction   |  Yes              |  Yes                   |
+|Data interaction      |  No               | No                     | no data will be transfer will take place with casing unit 
+|Material interaction  |  Yes              | no                    | material interaction take place between casing and movement unit. but no material  interaction between casing and obstacle detection unit. | 
+|Spatial interaction   |  Yes              |  Yes                   | spatial interaction occurs between both movement and obstacle detection unit. |
