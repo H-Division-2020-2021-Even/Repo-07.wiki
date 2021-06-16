@@ -14,6 +14,9 @@ Fig.1: Bio mimic spider bot.
 
 
 
+Link- https://www.pinterest.com/miloclaydon/spider-bot/
+
+
 # Team details
 
 |Sl.no.|Student Name|Student USN|Github ID|
@@ -23,4 +26,4 @@ Fig.1: Bio mimic spider bot.
 |3|Rohan Kurdekar|01FE20BCS073|Rohan61102|
 |4|Shreyas Magajikondi|01FE20BEC046|ShreyasMagajikondi|
 
-Links-https://www.pinterest.com/miloclaydon/spider-bot/
+
