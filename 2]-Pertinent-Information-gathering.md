@@ -9,6 +9,9 @@ The crawl gait (which is also known as quadruped gait) can be converted into a p
 
 
 Fig.2: Spider bot.
+
+
+
 source-http://meped.io/mepedv2
 
 ###  Existing solutions to the problem
@@ -18,6 +21,9 @@ Instructables user MusaW has recently released a detailed guide to create a four
 
 ![](https://i.ebayimg.com/images/g/ASoAAOSwkoNTzeie/s-l400.jpg)
 Fig.3
+
+
+
 source-https://www.elabpeers.com/spider-robot-body.html
 
 
