@@ -14,4 +14,4 @@ Bio mimic robot designs attempt to translate biological principles into engineer
 |3|Rohan Kurdekar|01FE20BCS073|Rohan61102|
 |4|Shreyas Magajikondi|01FE20BEC046|ShreyasMagajikondi|
 
-
+Links-https://www.pinterest.com/miloclaydon/spider-bot/
