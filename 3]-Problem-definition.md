@@ -36,11 +36,11 @@ Design a robot which mimics spider and moves at speed of 1km/hr, weighing less t
 ## Establishing Functions
 |Sl.no.|Functions|
 |------|---------|
-|1| The robot must be able to move like a spider and must be able to detect obstacles in its path and must take action accordingly.|
+|1| The robot must be able to move like a spider and must be able to detect obstacles in its path.|
 |2| The robot must be controlled by mobile App.|
 
 ### Problem definition version 1.3 : 
-Design a robot which must be able to move like a spider and must be able to detect obstacles in its path and must take action accordingly and must be controlled by mobile App.
+Design a robot which must be able to move like a spider and must be able to detect obstacles in its path and must be controlled by mobile App.
 
  ## FINAL PROBLEM DEFINITION
 
