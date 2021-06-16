@@ -18,6 +18,8 @@
 # 2.2 Function Tree
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/fft.jpg?raw=true)
 
+Fig.4: Function tree
+
 # 2.3 List of identified Functions
 1. Movement of bot.
 2. Obstacle detection. 
