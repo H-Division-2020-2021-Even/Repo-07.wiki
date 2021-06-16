@@ -1,7 +1,7 @@
 ### QUESTIONS AND ANSWERS
 |SI.No|    Questions             |   Answers             |  Objective/Function/Constraint |
 |-----|--------------------------|-----------------------|--------------------------------|
-|1|What will be the energy source of robot?|The robot must work on DC power supply|Objective|
+|1|What will be the energy source of robot?|The robot must work on AC power supply|Objective|
 |2|  How much should it cost?|The robot must cost less than 4k|Constraint|
 |3|What must be it's dimensions?|The robot must have dimension of 1ft X 1ft X 0.5ft|Constraint|
   |4 |What extra feature should be added to the robot?|The robot must be able to move like a spider and must be able to detect obstacles in its path and must take action accordingly |Function|
