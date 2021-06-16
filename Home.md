@@ -5,3 +5,13 @@ Bio mimic robot designs attempt to translate biological principles into engineer
 
 ![](https://i.pinimg.com/originals/85/26/58/852658d7d98bf6c68101ab0c143bde8d.jpg)
 
+# Team details
+
+|Sl.no.|Student Name|Student USN|Github ID|
+|------|------------|-----------|---------|
+|1|Chinmay Kotur|01FE20BEC048|Chinmay0O7|
+|2|Gururaj Hegade|01FE20BCS082|gururajhegade|
+|3|Rohan Kurdekar|01FE20BCS073|Rohan61102|
+|4|Shreyas Magajikondi|01FE20BEC046|ShreyasMagajikondi|
+
+
