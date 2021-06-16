@@ -15,6 +15,7 @@
 |------|----------|
 |1| The robot must work on DC supply.|
 |2| Take movement in the free available space.|
+|3| The user must be notified if there is any obstacle.|
 
 ### Problem definition version 1.1 :
 Design a robot which mimics spider that works on DC supply must be able to detect obstacles and take movement accordingly.
