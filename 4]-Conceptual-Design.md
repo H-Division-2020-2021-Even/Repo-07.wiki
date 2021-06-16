@@ -5,13 +5,15 @@
 |1|Controlling Bot|
 |2|Display alert light|
 |3|Casing|
-|4|Movement of legs|
+|4|Legs Movement|
 |5|Navigate through different terrains|
 |6|Mechanical support to legs|
 |7|Sensing obstacles|
 |8|Detection of free space|
 |9|Take action accordingly|
 |10|Movement of bot|
+|11|Obsatcle detection|
+
 
 # 2.2 Function Tree
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/fft.jpg?raw=true)
