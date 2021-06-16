@@ -3,6 +3,9 @@ Bio mimic robot designs attempt to translate biological principles into engineer
 
 
 Fig.1
+
+
+
 ![](https://i.pinimg.com/originals/85/26/58/852658d7d98bf6c68101ab0c143bde8d.jpg)
 
 
