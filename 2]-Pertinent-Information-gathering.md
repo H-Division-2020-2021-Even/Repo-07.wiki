@@ -5,11 +5,11 @@ The main purpose of moving to legged robots is that they can handle irregular te
 The crawl gait (which is also known as quadruped gait) can be converted into a program and embedded into microcontroller which instructs servo motor to move in desired positions.
 
 
-![](https://www.electronicshub.org/wp-content/uploads/2019/08/Quadruped-Robot-Assembled-with-Sensor-Shield.jpg)
-
+![](https://lh3.googleusercontent.com/proxy/X22QeuOTWXpBj6o8ZhEUwliUsHWalRm_LwPX3fRo3t4zZoTrsLZP68EJhT8uI1UwRgVXCmIyUT-_ZVj3VQlyfCFX5pSLEqv9X2k3smPPD4wB8uirzoV6FSdRS2u8us1RJIbai5Gh3bkk)
 
 
 Fig.2: Spider bot.
+source-http://meped.io/mepedv2
 
 ###  Existing solutions to the problem
 Instructables user MusaW has recently released a detailed guide to create a four leg (quadruped) robot using SG90 servo with servo driver and all controlled using WIFI Web server via smartphone browser: the total cost of the robot, including electronics and 3D printed components, is around Rs.5700.
