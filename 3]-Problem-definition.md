@@ -44,7 +44,7 @@ Design a robot which must be able to move like a spider and must be able to dete
 
  ## FINAL PROBLEM DEFINITION
 
-Design a robot which mimics spider which can be controlled by a mobile App. The robot must be operated by DC power supply  must be able to detect obstacles and take movement in the free available space and must be supported by four legs. The robot must cost less than 4k,  the dimensions must be 1ft X 1ft X 0.5ft, weighing less than 1kg, must be able to move at speed of 1km/hr.
+Design a robot which mimics spider . The robot must be operated by DC power supply  must be able to detect obstacles and take movement in the free available space and must be supported by four legs. The robot must cost less than 4k,  the dimensions must be 1ft X 1ft X 0.5ft, weighing less than 1kg, must be able to move at speed of 1km/hr.
 
 
 
