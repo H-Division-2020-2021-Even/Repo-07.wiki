@@ -7,6 +7,8 @@ The crawl gait (which is also known as quadruped gait) can be converted into a p
 
 
 ![](https://www.electronicshub.org/wp-content/uploads/2019/08/Quadruped-Robot-Assembled-with-Sensor-Shield.jpg)
+Fig.2
+
 ###  Existing solutions to the problem
 Instructables user MusaW has recently released a detailed guide to create a four leg (quadruped) robot using SG90 servo with servo driver and all controlled using WIFI Web server via smartphone browser: the total cost of the robot, including electronics and 3D printed components, is around $79.99.
 ![](https://i.ebayimg.com/images/g/ASoAAOSwkoNTzeie/s-l400.jpg)
