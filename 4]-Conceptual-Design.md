@@ -66,8 +66,7 @@ Table 2.4- Morphological Chart
 
 
 ## 2.5.3 Concept 3
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/spider%20bot%202.jpeg?raw=true)
-
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/IMG_20210620_180850__01.jpg?raw=true)
 
 
 ### Means Used-
