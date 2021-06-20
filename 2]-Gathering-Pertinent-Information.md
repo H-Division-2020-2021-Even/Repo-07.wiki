@@ -7,6 +7,9 @@ The crawl gait (which is also known as quadruped gait) can be converted into a p
 
 ![](https://lh3.googleusercontent.com/proxy/X22QeuOTWXpBj6o8ZhEUwliUsHWalRm_LwPX3fRo3t4zZoTrsLZP68EJhT8uI1UwRgVXCmIyUT-_ZVj3VQlyfCFX5pSLEqv9X2k3smPPD4wB8uirzoV6FSdRS2u8us1RJIbai5Gh3bkk)
 
+![](http://meped.io/sites/default/files/inline-images/mePed%20Base%20Kit%2C%20600.jpg)
+
+
 
 Fig.2: Spider bot.
 
