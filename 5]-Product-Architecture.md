@@ -4,7 +4,7 @@
 
 
 
-Fig. : Clustering of subfunctions.
+Fig.5 : Clustering of subfunctions.
 # Subsystem list 
 1. Movement of bot.
 2. Obstacle detection. 
