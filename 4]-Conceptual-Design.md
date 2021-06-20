@@ -72,7 +72,7 @@ Table 2.4- Morphological Chart
 ### Means Used-
 1. Movement of legs- DC motor
 2. Controlling Bot- Voice Control
-3. Obstacle detection- IR sensor
+3. Obstacle detection- Ultrasonic sensor
 4. Alert message- LCD screen
 5. Casing- Fibre
 
@@ -87,6 +87,6 @@ Table 2.4- Morphological Chart
 ### Means Used-
 1. Movement of legs- Stepper motor
 2. Controlling Bot- Remote Control
-3. Obstacle detection- Ultra sonic sensor
+3. Obstacle detection- IR Sensor
 4. Alert message- LED bulbs
 5. Casing- Wooden
