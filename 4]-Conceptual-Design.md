@@ -85,7 +85,7 @@ Table 2.4- Morphological Chart
 
 ## 2.5.4 Concept 4
 
-
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/1624212930365.jpg?raw=true)
 
 ### Means Used-
 1. Movement of legs- Toy Servo motor 
