@@ -38,8 +38,7 @@ Table 2.4- Morphological Chart
 
 # 2.5 Concept Generation
 ## 2.5.1 Concept 1
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/SAVE_20210530_233041.jpg?raw=true)
-
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/IMG_20210620_175022__01.jpg?raw=true)
 
 
 ### Means Used-
