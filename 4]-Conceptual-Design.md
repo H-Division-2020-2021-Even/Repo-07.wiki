@@ -1,6 +1,5 @@
 # 2.1 Establishing Functions
-### Table 1 : List of  all identified functions
-Table 2.1- Identified Functions
+### Table 2.1 : List of  all identified functions
 |Sl.no.| Funtions|
 |------|---------|
 |1|Controlling Bot|
