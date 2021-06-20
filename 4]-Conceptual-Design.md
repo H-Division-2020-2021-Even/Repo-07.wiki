@@ -20,11 +20,14 @@
 
 Fig.4: Function tree
 
+
 # 2.3 List of identified Functions
 1. Movement of bot.
 2. Obstacle detection. 
 3. Casing.
+
 # 2.4 Establishing means- Morphological Chart
+Table 2.4- Morphological Chart
 |Sl.no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
 |1|Movement of legs|Servo motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Servo-Motor.jpg?raw=true)|DC motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/dc.jpg?raw=true)|Stepper motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/stepper-motor-500x500.jpg?raw=true)|Toy servo motor![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/toy%20servo.jpg?raw=true) |
