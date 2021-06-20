@@ -51,16 +51,17 @@ Table 2.4- Morphological Chart
 
 
 ## 2.5.2 Concept 2
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/jms6pg3v_l.jpg?raw=true)
-
 
 
 ### Means Used-
-1. Movement of legs- Toy Servo motor 
-2. Controlling Bot- Joystick control
-3. Obstacle detection- Proximity Sensor
-4. Alert message- Mobile App Notification
-5. Casing- Metal
+1. Movement of legs- Stepper motor
+2. Controlling Bot- Remote Control
+3. Obstacle detection- IR Sensor
+4. Alert message- LED bulbs
+5. Casing- Wooden
+
+
+
 
 
 
@@ -79,13 +80,12 @@ Table 2.4- Morphological Chart
 
 
 ## 2.5.4 Concept 4
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/IMG_20210606_235357.jpg?raw=true)
 
 
 
 ### Means Used-
-1. Movement of legs- Stepper motor
-2. Controlling Bot- Remote Control
-3. Obstacle detection- IR Sensor
-4. Alert message- LED bulbs
-5. Casing- Wooden
+1. Movement of legs- Toy Servo motor 
+2. Controlling Bot- Joystick control
+3. Obstacle detection- Proximity Sensor
+4. Alert message- Mobile App Notification
+5. Casing- Metal
