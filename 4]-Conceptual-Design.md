@@ -38,13 +38,12 @@ Table 2.4- Morphological Chart
 
 # 2.5 Concept Generation
 ## 2.5.1 Concept 1
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/IMG_20210620_175022__01.jpg?raw=true)
-
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/IMG_20210701_225109__01.jpg?raw=true)
 
 ### Means Used-
 1. Movement of legs- Servo motor
-2. Controlling Bot- Mobile App
-3. Obstacle detection- LDR sensor
+2. Controlling Bot- Remote control
+3. Obstacle detection- Ultrasonic sensor
 4. Alert message- OLED display
 5. Casing- Plastic
 
@@ -59,7 +58,7 @@ Table 2.4- Morphological Chart
 
 ### Means Used-
 1. Movement of legs- Stepper motor
-2. Controlling Bot- Remote Control
+2. Controlling Bot- Mobile App
 3. Obstacle detection- IR Sensor
 4. Alert message- LED bulbs
 5. Casing- Wooden
@@ -76,7 +75,7 @@ Table 2.4- Morphological Chart
 ### Means Used-
 1. Movement of legs- DC motor
 2. Controlling Bot- Voice Control
-3. Obstacle detection- Ultrasonic sensor
+3. Obstacle detection- LDR sensor
 4. Alert message- LCD screen
 5. Casing- Fibre
 
