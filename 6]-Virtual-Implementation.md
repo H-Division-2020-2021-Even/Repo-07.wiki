@@ -38,3 +38,40 @@
 
 ### i] Final Assembly
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final.png?raw=true)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## * Bill of materials*
+
+|Sl. no|Part name|Material|Specifications|Quantity|Fabrication process|
+|------|---------|--------|--------------|--------|-------------------|
+|1|Leg part 1| Acrylic sheet|40*15(mm)|4|Laser cutting|
+|2|Leg part 2| Acrylic sheet|75*15(mm) with one end hole|4|Laser cutting|
+|3|Leg part 3| Acrylic sheet|75*15(mm) with both end holes|4|Laser cutting|
+|4| Servo motor|-|-|12|-|
+|5|Arduino UNO R3|-|-|1|-|
+|6|Ultrasonic sensor|-|-|1|-|
+|7|Battery |-|(9V) |2|-|
+|8|Resistor|-|nearly 290 ohms|1|-|
+|9|Bread-board|-|-|1|-|
+
+
+
