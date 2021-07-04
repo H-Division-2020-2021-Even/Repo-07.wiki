@@ -83,10 +83,10 @@
 |7|Battery |-|(9V) |2|-|
 |8|Resistor|-|nearly 290 ohms|1|-|
 |9|Bread-board|-|-|1|-|
-|10|Bolt|-|8mm|-|
-|11|L-Clamp|-|7mm|-|
-|12|IR sensor|-|-|-|
-|13|Remote Control|-|-|-|
+|10|Bolt|-|8mm|-|-|
+|11|L-Clamp|-|7mm|-|-|
+|12|IR sensor|-|-|-|-|
+|13|Remote Control|-|-|-|-|
 
 
 
