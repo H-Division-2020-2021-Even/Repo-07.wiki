@@ -81,7 +81,7 @@
 |5|Arduino UNO R3|-|-|1|-|
 |6|Ultrasonic sensor|-|-|1|-|
 |7|Battery |-|(9V) |2|-|
-|8|Resistor|-|1k-ohms|1|-|
+|8|Resistor|-|1 k-ohms|1|-|
 |9|Bread-board|-|-|1|-|
 |10|Bolt|-|8mm|-|-|
 |11|L-Clamp|-|7mm|-|-|
