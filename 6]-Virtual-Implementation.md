@@ -74,15 +74,19 @@
 
 |Sl. no|Part name|Material with which the parts is made up of|Description|Quantity|Fabricating Process (if needed)|
 |------|---------|-------------------------------------------|-----------|--------|-------------------------------|
-|1|Leg part 1| Acrylic sheet|40*15(mm)|4|-|
-|2|Leg part 2| Acrylic sheet|75*15(mm) with one end hole|4|-|
-|3|Leg part 3| Acrylic sheet|75*15(mm) with both end holes|4|-|
+|1|Leg part 1| Acrylic sheet|40*15(mm)|4|Cutting|
+|2|Leg part 2| Acrylic sheet|75*15(mm) with one end hole|4|Cutting|
+|3|Leg part 3| Acrylic sheet|75*15(mm) with both end holes|4|Cutting|
 |4| Servo motor|-|-|12|-|
 |5|Arduino UNO R3|-|-|1|-|
 |6|Ultrasonic sensor|-|-|1|-|
 |7|Battery |-|(9V) |2|-|
 |8|Resistor|-|nearly 290 ohms|1|-|
 |9|Bread-board|-|-|1|-|
+|10|Bolt|-|8mm|-|
+|11|L-Clamp|-|7mm|-|
+|12|IR sensor|-|-|-|
+|13|Remote Control|-|-|-|
 
 
 
