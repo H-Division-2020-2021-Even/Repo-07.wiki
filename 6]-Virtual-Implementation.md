@@ -61,8 +61,8 @@
 
 # ii] Bill of materials*
 
-|Sl. no|Part name|Material|Dimensions|Quantity|Fabrication process|
-|------|---------|--------|--------------|--------|-------------------|
+|Sl. no|Part name|Material with which the parts is made up of|Description|Quantity|Fabricating Process (if needed)|
+|------|---------|-------------------------------------------|-----------|--------|-------------------------------|
 |1|Leg part 1| Acrylic sheet|40*15(mm)|4|-|
 |2|Leg part 2| Acrylic sheet|75*15(mm) with one end hole|4|-|
 |3|Leg part 3| Acrylic sheet|75*15(mm) with both end holes|4|-|
