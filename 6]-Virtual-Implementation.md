@@ -74,9 +74,9 @@
 
 |Sl. no|Part name|Material with which the parts is made up of|Description|Quantity|Fabricating Process (if needed)|
 |------|---------|-------------------------------------------|-----------|--------|-------------------------------|
-|1|Leg part 1| Acrylic sheet|32.5mm*5mm*118.2mm|4|Cutting|
-|2|Leg part 2| Acrylic sheet|55mm*33mm*5mm|4|Cutting|
-|3|Leg part 3| Acrylic sheet|10.5mm*35mm*33mm|4|Cutting|
+|1|Leg part 1| Acrylic sheet|32.5mm * 5mm * 118.2mm|4|Cutting|
+|2|Leg part 2| Acrylic sheet|55mm * 33mm * 5mm|4|Cutting|
+|3|Leg part 3| Acrylic sheet|10.5mm * 35mm * 33mm|4|Cutting|
 |4| Servo motor|-|-|12|-|
 |5|Arduino UNO R3|-|-|1|-|
 |6|Ultrasonic sensor|-|-|1|-|
