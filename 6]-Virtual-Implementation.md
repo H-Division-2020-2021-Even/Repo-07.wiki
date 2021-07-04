@@ -87,6 +87,6 @@
 |11|L-Clamp|-|7mm|-|-|
 |12|IR sensor|-|-|-|-|
 |13|Remote Control|-|-|-|-|
-
+|14|Wires|-|Male to Male, Male to Female| |-| 
 
 
