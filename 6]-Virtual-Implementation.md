@@ -36,7 +36,18 @@
 
 
 
-### i] Final Assembly
+### i] Bolt 
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/bolt.png?raw=true)
+
+
+
+
+### j] L-Clamp
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/l%20clamp.png?raw=true)
+
+
+
+### k] Final Assembly
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final.png?raw=true)
 
 
