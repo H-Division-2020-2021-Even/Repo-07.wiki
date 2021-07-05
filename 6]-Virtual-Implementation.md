@@ -1,4 +1,4 @@
-# i] 3-D Model
+### # i] 3-D Model
 ### a] Leg part 1
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/leg1.png?raw=true)
 
@@ -91,4 +91,4 @@
 
 
 # iii] FLOW CHART*
-![]()
+![](### ![](https://github.com/H-Division-2020-2021-Even/Repo-07/commit/04857e553ff6d7827b622042c4063921476ef2b1))
