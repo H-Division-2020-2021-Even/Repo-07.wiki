@@ -72,7 +72,7 @@
 
 # ii] Bill of materials*
 
-|Sl. no|Part name|Material with which the parts is made up of|Description|Quantity|Fabricating Process (if needed)|
+|Sl. no| Part name |Material with which the parts is made up of |Description |Quantity |Fabricating Process (if needed)|
 |------|---------|-------------------------------------------|-----------|--------|-------------------------------|
 |1|Leg part 1| Acrylic sheet|32.5mm * 5mm * 118.2mm|4|Cutting|
 |2|Leg part 2| Acrylic sheet|55mm * 33mm * 5mm|4|Cutting|
@@ -90,3 +90,5 @@
 |14|Wires|-|Male to Male, Male to Female| |-| 
 
 
+# iii] FLOW CHART*
+https://github.com/H-Division-2020-2021-Even/Repo-07/commit/04857e553ff6d7827b622042c4063921476ef2b1
