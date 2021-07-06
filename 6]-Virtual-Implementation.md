@@ -67,10 +67,12 @@
 
 
 
+##
 
 
 
-# ii] Bill of materials*
+
+# iii] Bill of materials*
 
 |Sl. no| Part name |Material with which the parts is made up of |Description |Quantity |Fabricating Process (if needed)|
 |------|---------|-------------------------------------------|-----------|--------|-------------------------------|
