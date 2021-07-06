@@ -53,21 +53,8 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # ii]Circuit 
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Circuit%20design%20Shiny%20Wolt%20_%20Tinkercad%20-%20Google%20Chrome%207_7_2021%201_00_43%20AM.png?raw=true)
 
 
 
