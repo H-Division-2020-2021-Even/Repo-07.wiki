@@ -32,7 +32,7 @@
 
 
 ### h] Arduino Uno R3
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/arduino.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Arduino%20Uno%20R3.png?raw=true)
 
 
 
