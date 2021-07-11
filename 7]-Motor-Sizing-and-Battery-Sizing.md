@@ -1,15 +1,15 @@
 The weight of the Leg Part is (m) = density * volume
 
-Volume= = = 196.25 cm^3
+Volume= l * b * h = 32.5mm * 5mm * 118.2mm =  19.2075cm^3
 
 Density of the acrylic sheet is 1.185 g/cm^3
 
-Mass = 1.185 * 196.25 = 232.55 g
+Mass = 1.185 * 19.2075 = 22.765 g
 
 Force = mass * acceleration due to gravity
-Force = 0.23255 * 9.8 = 2.27 N
+Force = 0.02276 * 9.8 = 0.2232 N
 
-Torque = Force * Radius =2.27 * 0.05 = 0.1135 Nm = 1.157 kg-cm
+Torque = Force * Radius = 0.2232 * 0.05 = 0.1135 Nm = 1.157 kg-cm
 
 Total Torque = Torque * Factor of safety = 1.157 * 1.5 = 1.73 kg-cm
 
