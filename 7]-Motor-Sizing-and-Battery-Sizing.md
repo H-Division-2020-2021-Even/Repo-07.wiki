@@ -30,11 +30,3 @@ Total Torque = Torque * Factor of safety = 0.2692 * 1.5 = 0.4038 kg-cm
 |5v|107mA|107mA|
 |6v|250mA|3000mA|
 
-# Battery Requirements
-## For 4 hours of back up:
-1. 12v,720ma-2.8Ah of battery
-2. 5v,540ma-1.9Ah of battery
-
-# Adapter Required:
-1) 12v,1A
-2) 5v,0.5A 
