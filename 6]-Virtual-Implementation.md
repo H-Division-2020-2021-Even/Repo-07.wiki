@@ -69,7 +69,7 @@
 |3|Leg part 3| Acrylic sheet|10.5mm * 35mm * 33mm|4|Cutting|
 |4| Servo motor|-|6V|12|-|
 |5|Arduino UNO R3|-|-|1|-|
-|6|Ultrasonic sensor|-|-|1|-|
+|6|Ultrasonic sensor|-|5V  DC|1|-|
 |7|Battery |-|(9V) |2|-|
 |8|Resistor|-|1 k-ohms|1|-|
 |9|Bread-board|-|-|1|-|
