@@ -13,7 +13,6 @@ Torque = Force * Radius = 0.2232 * 0.1182 = 0.0264 Nm = 0.2692 kg-cm
 
 Total Torque = Torque * Factor of safety = 0.2692 * 1.5 = 0.4038 kg-cm
 
-## The motor with rated rpm of 60 is required.
 
 # POWER CALCULAIONS:
 |SL NO|COMPONENTS|CAPACITY|QUANTITY|TOTAL CAPACITY|
