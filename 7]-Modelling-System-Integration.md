@@ -4,7 +4,7 @@
 
 
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final%204.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/spider%20bot.png?raw=true)
 
 
 
@@ -14,19 +14,20 @@
 
 
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final%201.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/top.png?raw=true)
 
 
 
 
 
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final%202.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/side.png?raw=true)
 
 
 
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/front.png?raw=true)
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final%203.png?raw=true)
+
 
 # iii] Bill of materials
 
