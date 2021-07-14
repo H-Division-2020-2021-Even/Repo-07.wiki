@@ -13,45 +13,49 @@
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/leg3.png?raw=true)
 
 
-### d] Servo motor
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/servo.png?raw=true)
 
 
-### e] Leg Assembly
+
+### d] Leg Assembly
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/leg%20assembly.png?raw=true)
 
 
 
-### f] Battery
+### e] Battery
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/battery.png?raw=true)
 
 
 
-### g] UltraSonic Sensor
+### f] UltraSonic Sensor
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/sonic%20ultra%20sensor.png?raw=true)
 
 
-### h] Arduino Uno R3
+### g] Arduino Uno R3
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Arduino%20Uno%20R3.png?raw=true)
 
 
 
-### i] Bolt 
+### h] Bolt 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/bolt.png?raw=true)
 
 
 
 
-### j] L-Clamp
+### i] L-Clamp
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/l%20clamp.png?raw=true)
 
 
 
-### k] Final Assembly
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final.png?raw=true)
+### j] Servo motor
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/servo.png?raw=true)
 
 
+### k] Servo Stand
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/servo%20stand.png?raw=true)
 
+
+### l] Servo with stand
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/servo%20final'.png?raw=true)
 
 # ii]
 # Circuit1
