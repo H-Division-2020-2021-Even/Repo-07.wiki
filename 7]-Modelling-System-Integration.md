@@ -1,3 +1,33 @@
+# i] 3D Model 
+
+
+
+
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final%204.png?raw=true)
+
+
+
+
+
+
+
+
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final%201.png?raw=true)
+
+
+
+
+
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final%202.png?raw=true)
+
+
+
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/final%203.png?raw=true)
+
 # iii] Bill of materials
 
 |Sl. no| Part name |Material with which the parts is made up of |Description |Quantity |Fabricating Process (if needed)|
