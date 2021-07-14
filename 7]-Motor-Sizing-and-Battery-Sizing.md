@@ -29,3 +29,13 @@ Total Torque = Torque * Factor of safety = 0.2692 * 1.5 = 0.4038 kg-cm
 |5v|107mA|107mA|
 |6v|250mA|3000mA|
 
+Total current required by device = 3107 mA
+
+Required mAh = Total current * No of hours
+
+Hours = 2
+
+Required mAh = 6214 mAh
+
+Hence we need 6214 mAh ,12 V battery . We can use MI company's 6500 mAh battery.
+
