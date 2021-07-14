@@ -69,23 +69,48 @@
 
 
 # iii] Bill of materials
+## 1) Movement Unit
 
 |Sl. no| Part name |Material with which the parts is made up of |Description |Quantity |Fabricating Process (if needed)|
-|------|---------|-------------------------------------------|-----------|--------|-------------------------------|
+|------|---------|----------------------------------------------|------------|---------|-------------------------------|
+|1| Servo motor|-|6V|12|-|
+|2|Arduino UNO R3|-|-|1|-|
+|3|Battery |-|(9V) |2|-|
+|4|Resistor|-|1 k-ohms|1|-|
+|5|Bread-board|-|-|1|-|
+|6|IR sensor|-|-|-|-|
+|7|Remote Control|-|-|-|-|
+|8|Wires|-|Male to Male, Male to Female| |-| 
+
+
+## 2) Obstacle detection unit
+
+|Sl. no| Part name |Material with which the parts is made up of |Description |Quantity |Fabricating Process (if needed)|
+|------|---------|----------------------------------------------|------------|---------|-------------------------------|
+|1|Ultrasonic sensor|-|5V  DC|1|-|
+|2|Resistor|-|1 k-ohms|1|-|
+|3|Bread-board|-|-|1|-|
+|4|Wires|-|Male to Male, Male to Female| |-| 
+|5|Arduino UNO R3|-|-|1|-|
+
+
+
+## 3) Casing unit
+
+|Sl. no| Part name |Material with which the parts is made up of |Description |Quantity |Fabricating Process (if needed)|
+|------|---------|----------------------------------------------|------------|---------|-------------------------------|
 |1|Leg part 1| Acrylic sheet|118.2mm * 32.5mm * 5mm|4|Cutting|
 |2|Leg part 2| Acrylic sheet|55mm * 33mm * 5mm|4|Cutting|
 |3|Leg part 3| Acrylic sheet|35mm * 33mm * 10.5mm|4|Cutting|
 |4| Servo motor|-|6V|12|-|
-|5|Arduino UNO R3|-|-|1|-|
-|6|Ultrasonic sensor|-|5V  DC|1|-|
-|7|Battery |-|(9V) |2|-|
-|8|Resistor|-|1 k-ohms|1|-|
-|9|Bread-board|-|-|1|-|
-|10|Bolt|-|8mm|-|-|
-|11|L-Clamp|-|7mm|-|-|
-|12|IR sensor|-|-|-|-|
-|13|Remote Control|-|-|-|-|
-|14|Wires|-|Male to Male, Male to Female| |-| 
+|5|Bolt|-|8mm|-|-|
+|6|L-Clamp|-|7mm|-|-|
+
+
+
+
+
+
 
 
 
