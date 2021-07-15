@@ -118,4 +118,4 @@
 # iv] Flow Chart
 
  1) Movement of Bot Unit
-![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Screenshot%202021-07-14%20at%201.56.22%20PM.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Screenshot%202021-07-15%20at%204.06.42%20PM.png?raw=true)
