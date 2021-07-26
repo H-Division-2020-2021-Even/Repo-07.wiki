@@ -44,7 +44,7 @@ Table 2.4- Morphological Chart
 1. Movement of legs- Servo motor
 2. Controlling Bot- Remote control
 3. Obstacle detection- Ultrasonic sensor
-4. Alert message- OLED display
+4. Alert message- LCD screen
 5. Casing- Plastic
 
 
@@ -76,7 +76,7 @@ Table 2.4- Morphological Chart
 1. Movement of legs- DC motor
 2. Controlling Bot- Voice Control
 3. Obstacle detection- UltraSonic sensor sensor
-4. Alert message- LCD screen
+4. Alert message- OLED display
 5. Casing- Fibre
 
 
