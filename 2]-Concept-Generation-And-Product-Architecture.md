@@ -95,7 +95,7 @@ Table 2.4- Morphological Chart
 
 # Product Architecture
 
-# Function Tree
+##  Function Tree
 ![](https://github.com/H-Division-2020-2021-Even/Repo-07/blob/main/Clustering.jpg?raw=true)
 
 
